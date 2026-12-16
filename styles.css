@@ -141,7 +141,7 @@ body.quarto-dark {
   background: var(--paper-2);
 }
 
-/* ---- Listing cards (projects / blog) ---- */
+/* ---- Listing cards (projects / podcast) ---- */
 .quarto-listing .card {
   border: 1px solid var(--line);
   border-radius: 3px;

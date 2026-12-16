@@ -1,5 +1,5 @@
 ---
-pagetitle: "Books | Diego Andrés Pérez Ruiz"
+pagetitle: "Books | Diego Perez Ruiz"
 description: "Books by Dr Diego Andrés Pérez Ruiz on statistics, statistical modelling, Julia, machine learning, foundation models and artificial intelligence for social scientists."
 ---
 
@@ -135,16 +135,27 @@ A technical textbook exploring the mathematical and computational foundations of
 
 ::::: {.book}
 ```{=html}
-<div class="book-cover cover-ph wip" aria-hidden="true"><span class="ph-vol">En desarrollo</span><span class="ph-title" lang="es">Claude y otros demonios</span></div>
+<div class="book-cover cover-ph wip" aria-hidden="true"><span class="ph-vol">In development</span><span class="ph-title">Denoise</span></div>
 ```
 :::: {.book-info}
-[In development · Working title · Spanish]{.book-kicker}
+[In development · Working title]{.book-kicker}
 
-[Claude y otros demonios]{.book-title role="heading" aria-level="3" lang="es"}
+[Denoise: Diffusion, Flows, and the Large Vision Models Built on Them]{.book-title role="heading" aria-level="3"}
 
 [Dr Diego Andrés Pérez Ruiz]{.book-author}
 
-A book exploring artificial intelligence and its wider intellectual, philosophical and social implications, examining the changing relationship between human intelligence, technology and contemporary society.
+A technical textbook explaining how modern image generators work, from the mathematics of diffusion to the large vision models built on it. The intended audience includes advanced undergraduate and early postgraduate students.
+
+::: {.book-themes}
+- Diffusion models
+- Score matching and stochastic differential equations
+- Flow matching
+- Latent space, conditioning and guidance
+- U-Nets and Diffusion Transformers
+- Training and distillation
+- Evaluation of generated images
+- Video generation
+:::
 ::::
 :::::
 

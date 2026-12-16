@@ -20,18 +20,17 @@ a minute or two after each push.
 ```
 _quarto.yml            Site config: navbar, light/dark themes, footer
 index.qmd              Home — hero with the density-curve graphic
-about.qmd              About — profile card (photo) + bio, education, experience
+about.qmd              About — biography, education, experience
 projects/              Listing + one page per project
 software.qmd           Software — R, Julia, and Apps subsections (repo cards)
 teaching.qmd           Teaching (courses, workshops, materials)
 podcast/               AI Podcast — listing + episodes/
 publications/          Latest Publications (+ references.bib)
-blog/                  Blog listing + posts/
 contact.qmd            Contact links (+ optional Formspree form)
 theme.scss             Light theme
 theme-dark.scss        Dark theme (used by the navbar toggle)
 styles.css             Custom components + dark-mode variables
-assets/                Logo, profile photo, cv.pdf
+assets/                Logo, profile photo (not currently used)
 ```
 
 ## Still to fill in
@@ -39,7 +38,7 @@ assets/                Logo, profile photo, cv.pdf
 1. Your real email in `contact.qmd` (replace `your.email@example.com`).
 2. Publications in `publications/index.qmd`.
 3. Teaching entries in `teaching.qmd`, repos in `software.qmd`, podcast episodes in `podcast/episodes/`.
-4. Optionally a newer photo (`assets/profile.jpg`) and CV (`assets/cv.pdf`).
+4. Optionally a CV. Leave out date of birth and phone number: this repo is public.
 
 ## Run it locally
 

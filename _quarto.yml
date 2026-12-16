@@ -3,8 +3,6 @@ project:
   output-dir: _site
   preview:
     port: 4200
-  resources:
-    - assets/cv.pdf
   post-render:
     - _scripts/home-title.py
 
@@ -34,8 +32,6 @@ website:
         text: Books
       - href: publications/index.qmd
         text: Latest Publications
-      - href: blog/index.qmd
-        text: Blog
       - href: contact.qmd
         text: Contact
     right:

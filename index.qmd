@@ -1,5 +1,5 @@
 ---
-pagetitle: "Diego Andrés Pérez Ruiz | Lecturer in Social Statistics"
+pagetitle: "Diego Perez Ruiz | Lecturer in Social Statistics"
 description: "Lecturer in Social Statistics at the University of Manchester. Research in Bayesian inference, survey methodology, data integration, information theory and artificial intelligence."
 ---
 
@@ -8,7 +8,7 @@ description: "Lecturer in Social Statistics at the University of Manchester. Res
 ::: {.hero-text}
 [Lecturer in Social Statistics · Researcher]{.eyebrow}
 
-# Diego Andrés Pérez Ruiz {.hero-title}
+# Diego Perez Ruiz {.hero-title}
 
 ::: {.hero-lede}
 I develop statistical methods for learning from complex and imperfect data — [combining Bayesian inference, survey methodology and artificial intelligence to advance quantitative social science.]{.thesis}
@@ -17,7 +17,6 @@ I develop statistical methods for learning from complex and imperfect data — [
 ::: {.actions}
 [About me](about.qmd){.btn-pine .solid}
 [Research](projects/index.qmd){.btn-pine .ghost}
-[Download CV](assets/cv.pdf){.btn-pine .ghost}
 :::
 
 ::: {.social}
@@ -146,7 +145,7 @@ Artificial intelligence, data analytics and educational research.
 
 ## Books & Writing {.section-title}
 
-I am the author of a four-volume series on statistics, data science, machine learning and artificial intelligence with Julia for social scientists. My current writing projects extend this work into the mathematical foundations of large language models and the broader intellectual implications of artificial intelligence.
+I am the author of a four-volume series on statistics, data science, machine learning and artificial intelligence with Julia for social scientists. My current writing projects extend this work into the mathematical foundations of large language models and of diffusion models for image generation.
 
 ```{=html}
 <ul class="book-strip" aria-label="Julia for Social Scientists, volumes I to IV">
