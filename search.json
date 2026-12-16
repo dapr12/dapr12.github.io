@@ -49,81 +49,11 @@
     "text": "Notes\n\nFeature extraction and classification on high-dimensional biomedical data.\nEmphasis on reproducibility and interpretable outputs for clinical collaborators.\n\nReplace this text with a fuller write-up, figures, or embedded analysis whenever you’re ready — this page can run live R/Python/Julia code."
   },
   {
-    "objectID": "podcast/episodes/welcome-episode/index.html",
-    "href": "podcast/episodes/welcome-episode/index.html",
-    "title": "Episode 1 — Pilot",
+    "objectID": "podcast/index.html",
+    "href": "podcast/index.html",
+    "title": "AI Podcast",
     "section": "",
-    "text": "A short intro episode. Replace this text with show notes, guest bios, and links."
-  },
-  {
-    "objectID": "podcast/episodes/welcome-episode/index.html#listen",
-    "href": "podcast/episodes/welcome-episode/index.html#listen",
-    "title": "Episode 1 — Pilot",
-    "section": "Listen",
-    "text": "Listen\nEmbed a player by pasting the “share → embed” code from your podcast host, or put an audio file in this folder and add an &lt;audio controls src=\"episode-01.mp3\"&gt; element here."
-  },
-  {
-    "objectID": "podcast/episodes/welcome-episode/index.html#show-notes",
-    "href": "podcast/episodes/welcome-episode/index.html#show-notes",
-    "title": "Episode 1 — Pilot",
-    "section": "Show notes",
-    "text": "Show notes\n\nTopic one\nTopic two\nLinks mentioned"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Diego Perez Ruiz",
-    "section": "",
-    "text": "Lecturer in Social Statistics · Researcher\n\n\n\nI develop statistical methods for learning from complex and imperfect data — combining Bayesian inference, survey methodology and artificial intelligence to advance quantitative social science.\n\n\nAbout me Research\n\n\nGitHub · Scholar · ORCID · University profile · Email\n\n\n\n\n\n  Illustration: three overlapping probability density curves\nCurrently\nI am a Lecturer in Social Statistics at the University of Manchester, where my research focuses on Bayesian statistical methodology, survey inference, data integration and computational statistics.\nMy current work explores how probability and non-probability data sources can be combined to improve statistical inference, how information theory can guide data collection and integration, and how artificial intelligence can support rigorous and reproducible social science research.\nAlongside my research, I teach postgraduate courses in statistics, machine learning and advanced quantitative methods, develop open-source computational resources, and write about data science and artificial intelligence.\nFocus areas"
-  },
-  {
-    "objectID": "index.html#research-interests",
-    "href": "index.html#research-interests",
-    "title": "Diego Perez Ruiz",
-    "section": "Research Interests",
-    "text": "Research Interests\n\n\nBayesian Statistics\nBayesian modelling, hierarchical models, posterior inference and uncertainty quantification.\n\n\nSurvey Data Integration\nIntegration of probability and non-probability samples, selection bias and population-level inference.\n\n\nInformation Theory and Adaptive Survey Design\nEntropy-based stopping rules, estimand-aware prioritisation and information-driven data collection.\n\n\nArtificial Intelligence and Computational Social Science\nAI-augmented data, statistical validity, machine learning and reproducible computational methodology."
-  },
-  {
-    "objectID": "index.html#selected-research-projects",
-    "href": "index.html#selected-research-projects",
-    "title": "Diego Perez Ruiz",
-    "section": "Selected Research Projects",
-    "text": "Selected Research Projects\n\n\nFunded project\n\nBritish Academy/Leverhulme Research Project\nBayesian integration of probability and non-probability samples.\n\n\n\nOngoing research\n\nAdaptive Survey Design\nEstimand-aware subgroup prioritisation.\n\n\n\nOngoing research\n\nBayesian AI-Augmented Social Science Data\nStatistical validity and uncertainty quantification.\n\n\n\nOngoing research\n\nB-AI DataLab\nArtificial intelligence, data analytics and educational research."
-  },
-  {
-    "objectID": "index.html#books-writing",
-    "href": "index.html#books-writing",
-    "title": "Diego Perez Ruiz",
-    "section": "Books & Writing",
-    "text": "Books & Writing\nI am the author of a four-volume series on statistics, data science, machine learning and artificial intelligence with Julia for social scientists. My current writing projects extend this work into the mathematical foundations of large language models and of diffusion models for image generation.\n\n  Vol. IUsing Julia for Introductory Statistics in Social Sciences\n  Vol. IIIntermediate Statistical Modelling with Julia\n  Vol. IIIAdvanced Data Science and Machine Learning with Julia for Social Scientists\n  Vol. IVFoundation Models and Agentic AI with Julia for Social Scientists\n\nExplore all books →"
-  },
-  {
-    "objectID": "publications/index.html",
-    "href": "publications/index.html",
-    "title": "Latest Publications",
-    "section": "",
-    "text": "Research output\nA list of publications and preprints. The full and most current record lives on Google Scholar."
-  },
-  {
-    "objectID": "publications/index.html#section",
-    "href": "publications/index.html#section",
-    "title": "Latest Publications",
-    "section": "2024",
-    "text": "2024\n\n\n2024\n\n\nYour paper title goes here\nJournal or venue · co-authors\nShort summary of the contribution. PDF DOI\n\n\nDuplicate the block above for each publication, or switch to the .bib workflow described in the note."
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Get in touch\nI’m based at the University of Manchester, Oxford Rd, Manchester M13 9PL.\nThe quickest way to reach me:\n\nEmail · GitHub · Google Scholar\n\n\n\n\n\n\n\n\nWant a working contact form? Quarto sites are static, so a form needs a small third-party service. Formspree is the simplest: create a free form, then drop its endpoint into the HTML below and uncomment it."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "Biography\nI am broadly interested in statistical theory and methodology, with a particular focus on functional data and nonparametric statistics. Statistics matters more than ever because of the ease with which we now collect large amounts of data — and the real challenge is sorting through it to separate consistent patterns from noise. How best to use the tools that let us do that is the focus of my work.\nI completed my PhD in Mathematical Sciences at the University of Manchester. Before Manchester, I did an MSc in Statistics and Probability at the Center for Mathematical Research (CIMAT), and prior to that a BSc in Applied Mathematics and Computer Science at the National Autonomous University of Mexico (UNAM).\n\nEducation\n\n\n2019\n\n\nPhD, Mathematical Sciences\nThe University of Manchester\n\n\n\n\n2013\n\n\nMSc, Probability & Statistics\nCenter for Mathematical Research (CIMAT)\n\n\n\n\n2008\n\n\nBSc, Applied Mathematics & Computer Science\nNational Autonomous University of Mexico (UNAM)\n\n\n\nExperience\n\n\nDec 2019 — Present\n\n\nData Analyst\nMosscare St Vincent’s Housing Group\nDeveloping and maintaining asset-management databases that support the procurement, monitoring, and review of asset-investment programmes.\n\n\n\n\nSep — Nov 2019\n\n\nResearch Associate in Statistics\nUniversity of Manchester — Dept. of Mathematics\nModelling the prediction of hypoglycaemia from continuous glucose monitoring in congenital hyperinsulinism (CHI).\n\n\n\n\nApr — Aug 2018\n\n\nResearch Assistant in Statistics\nThe University of Manchester\nCarried a specific research agenda under the supervision of Prof. Wendy Olsen.\n\n\n\nBeyond work\nAway from the keyboard you’ll find me running 10Ks, swimming, and playing chess."
+    "text": "Conversations on AI & statistics\nA podcast about machine learning, statistics, and the people building with them — accessible discussions that connect methods to real-world use.\n\nStories\n\n\nStatistical Zen\nForty short parables about statistics, covering core ideas, Bayesian methods, sampling, regression, causal inference and machine learning. You can filter them by topic and by level, from general readers to graduate students.\nRead the stories →\n\n\n\nEpisodes\nComing soon. The first episodes are on their way."
   },
   {
     "objectID": "software.html",
@@ -147,11 +77,60 @@
     "text": "Apps\nInteractive Shiny apps that run in the browser, with nothing to install.\n\n\nBayesian Uncertainty\nExplore how much uncertainty comes from sampling and how much from unknown selection when probability samples are combined with AI-generated or other non-probability data.\nLaunch → · Paper code →\n\n\nProbability Calculator\nCalculate and plot probabilities for the normal, binomial, Poisson, uniform, exponential and t distributions.\nLaunch → · GitHub →"
   },
   {
-    "objectID": "podcast/index.html",
-    "href": "podcast/index.html",
-    "title": "AI Podcast",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "Conversations on AI & statistics\nA podcast about machine learning, statistics, and the people building with them — accessible discussions that connect methods to real-world use. New episodes are listed below.\n\nApple Podcasts · Spotify · RSS\n\n\n\n\n\n\n\n\n\n\n\nEpisode 1 — Pilot\n\n\n\nA first conversation: what this podcast is about and where it’s headed.\n\n\n\n\n\n\nJan 25, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Biography\nI am broadly interested in statistical theory and methodology, with a particular focus on functional data and nonparametric statistics. Statistics matters more than ever because of the ease with which we now collect large amounts of data — and the real challenge is sorting through it to separate consistent patterns from noise. How best to use the tools that let us do that is the focus of my work.\nI completed my PhD in Mathematical Sciences at the University of Manchester. Before Manchester, I did an MSc in Statistics and Probability at the Center for Mathematical Research (CIMAT), and prior to that a BSc in Applied Mathematics and Computer Science at the National Autonomous University of Mexico (UNAM).\n\nEducation\n\n\n2019\n\n\nPhD, Mathematical Sciences\nThe University of Manchester\n\n\n\n\n2013\n\n\nMSc, Probability & Statistics\nCenter for Mathematical Research (CIMAT)\n\n\n\n\n2008\n\n\nBSc, Applied Mathematics & Computer Science\nNational Autonomous University of Mexico (UNAM)\n\n\n\nExperience\n\n\nDec 2019 — Present\n\n\nData Analyst\nMosscare St Vincent’s Housing Group\nDeveloping and maintaining asset-management databases that support the procurement, monitoring, and review of asset-investment programmes.\n\n\n\n\nSep — Nov 2019\n\n\nResearch Associate in Statistics\nUniversity of Manchester — Dept. of Mathematics\nModelling the prediction of hypoglycaemia from continuous glucose monitoring in congenital hyperinsulinism (CHI).\n\n\n\n\nApr — Aug 2018\n\n\nResearch Assistant in Statistics\nThe University of Manchester\nCarried a specific research agenda under the supervision of Prof. Wendy Olsen.\n\n\n\nBeyond work\nAway from the keyboard you’ll find me running 10Ks, swimming, and playing chess."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Get in touch\nI’m based at the University of Manchester, Oxford Rd, Manchester M13 9PL.\nYou can find me on:\n\nGitHub · Google Scholar"
+  },
+  {
+    "objectID": "publications/index.html",
+    "href": "publications/index.html",
+    "title": "Latest Publications",
+    "section": "",
+    "text": "Research output\nA list of publications and preprints. The full and most current record lives on Google Scholar."
+  },
+  {
+    "objectID": "publications/index.html#section",
+    "href": "publications/index.html#section",
+    "title": "Latest Publications",
+    "section": "2024",
+    "text": "2024\n\n\n2024\n\n\nYour paper title goes here\nJournal or venue · co-authors\nShort summary of the contribution. PDF DOI\n\n\nDuplicate the block above for each publication, or switch to the .bib workflow described in the note."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Diego Perez Ruiz",
+    "section": "",
+    "text": "Lecturer in Social Statistics · Researcher\n\n\n\nI develop statistical methods for learning from complex and imperfect data — combining Bayesian inference, survey methodology and artificial intelligence to advance quantitative social science.\n\n\nAbout me Research\n\n\nGitHub · Scholar · ORCID · University profile · Contact\n\n\n\n\n\n  Illustration: three overlapping probability density curves\nCurrently\nI am a Lecturer in Social Statistics at the University of Manchester, where my research focuses on Bayesian statistical methodology, survey inference, data integration and computational statistics.\nMy current work explores how probability and non-probability data sources can be combined to improve statistical inference, how information theory can guide data collection and integration, and how artificial intelligence can support rigorous and reproducible social science research.\nAlongside my research, I teach postgraduate courses in statistics, machine learning and advanced quantitative methods, develop open-source computational resources, and write about data science and artificial intelligence.\nFocus areas"
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Diego Perez Ruiz",
+    "section": "Research Interests",
+    "text": "Research Interests\n\n\nBayesian Statistics\nBayesian modelling, hierarchical models, posterior inference and uncertainty quantification.\n\n\nSurvey Data Integration\nIntegration of probability and non-probability samples, selection bias and population-level inference.\n\n\nInformation Theory and Adaptive Survey Design\nEntropy-based stopping rules, estimand-aware prioritisation and information-driven data collection.\n\n\nArtificial Intelligence and Computational Social Science\nAI-augmented data, statistical validity, machine learning and reproducible computational methodology."
+  },
+  {
+    "objectID": "index.html#selected-research-projects",
+    "href": "index.html#selected-research-projects",
+    "title": "Diego Perez Ruiz",
+    "section": "Selected Research Projects",
+    "text": "Selected Research Projects\n\n\nFunded project\n\nBritish Academy/Leverhulme Research Project\nBayesian integration of probability and non-probability samples.\n\n\n\nOngoing research\n\nAdaptive Survey Design\nEstimand-aware subgroup prioritisation.\n\n\n\nOngoing research\n\nBayesian AI-Augmented Social Science Data\nStatistical validity and uncertainty quantification.\n\n\n\nOngoing research\n\nB-AI DataLab\nArtificial intelligence, data analytics and educational research."
+  },
+  {
+    "objectID": "index.html#books-writing",
+    "href": "index.html#books-writing",
+    "title": "Diego Perez Ruiz",
+    "section": "Books & Writing",
+    "text": "Books & Writing\nI am the author of a four-volume series on statistics, data science, machine learning and artificial intelligence with Julia for social scientists. My current writing projects extend this work into the mathematical foundations of large language models and of diffusion models for image generation.\n\n  Vol. IUsing Julia for Introductory Statistics in Social Sciences\n  Vol. IIIntermediate Statistical Modelling with Julia\n  Vol. IIIAdvanced Data Science and Machine Learning with Julia for Social Scientists\n  Vol. IVFoundation Models and Agentic AI with Julia for Social Scientists\n\nExplore all books →"
   },
   {
     "objectID": "teaching.html",
