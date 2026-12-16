@@ -130,28 +130,21 @@
     "href": "software.html",
     "title": "Software",
     "section": "",
-    "text": "Code & tools\nOpen-source packages, analysis code, and apps I build and maintain — mostly around statistics, functional data, and making methods easier to use. Most of it lives on GitHub."
+    "text": "Code & tools\nOpen-source R packages and interactive apps I build and maintain, mostly for functional data, ordinal data, survey data and Bayesian statistics. More code is on GitHub."
   },
   {
-    "objectID": "software.html#r",
-    "href": "software.html#r",
+    "objectID": "software.html#r-packages",
+    "href": "software.html#r-packages",
     "title": "Software",
-    "section": "R",
-    "text": "R\nStatistical methods and analysis code in R.\n\n\npkgname\nAn R package for functional-data methods — short description of what it does.\nGitHub →\n\n\nanalysis-scripts\nReproducible analysis code and helper functions used across projects.\nGitHub →"
-  },
-  {
-    "objectID": "software.html#julia",
-    "href": "software.html#julia",
-    "title": "Software",
-    "section": "Julia",
-    "text": "Julia\nHigh-performance implementations and experiments in Julia.\n\n\nJuliaPkg.jl\nA Julia package for fast nonparametric estimation — short description.\nGitHub →\n\n\nexperiments\nBenchmarks and numerical experiments comparing methods.\nGitHub →"
+    "section": "R packages",
+    "text": "R packages\nTwo packages are on CRAN, and a third has been submitted.\n\n\nfdclassify\nSupervised classification for functional data using signed depth. It includes nearest-neighbour, kernel-density Bayes, logistic regression and GAM classifiers.\ninstall.packages(\"fdclassify\")\nCRAN →\n\n\nordpp\nExploratory projection pursuit for ordinal data. It estimates category scores and a projection direction together, with permutation tests on held-out data.\ninstall.packages(\"ordpp\")\nCRAN → · GitHub →\n\n\nbayesSampleMix\nBayesian regression that combines a probability sample with a non-probability sample, allowing for units that don’t fit the target model. With Constanza Avalos Valdebenito.\nSubmitted to CRAN\nGitHub →"
   },
   {
     "objectID": "software.html#apps",
     "href": "software.html#apps",
     "title": "Software",
     "section": "Apps",
-    "text": "Apps\nInteractive tools, dashboards, and web apps that make methods usable without code.\n\n\nshiny-explorer\nA Shiny app for exploring a dataset or model interactively.\nLaunch → · Source →\n\n\ndashboard\nA small dashboard built with Quarto / Observable.\nLaunch → · Source →"
+    "text": "Apps\nInteractive Shiny apps that run in the browser, with nothing to install.\n\n\nBayesian Uncertainty\nExplore how much uncertainty comes from sampling and how much from unknown selection when probability samples are combined with AI-generated or other non-probability data.\nLaunch → · Paper code →\n\n\nProbability Calculator\nCalculate and plot probabilities for the normal, binomial, Poisson, uniform, exponential and t distributions.\nLaunch → · GitHub →"
   },
   {
     "objectID": "podcast/index.html",
@@ -165,7 +158,7 @@
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "In the classroom\nCourses, workshops, and supervision in statistics, data analysis, and scientific computing. I care about making statistical ideas usable — helping people move from “what does this output mean?” to reasoning confidently about their own data.\n\nCourses & workshops\n\n\nYear\n\n\nCourse or workshop title\nInstitution · role (lecturer / TA / instructor)\nOne or two lines on the topic, level, and tools used (R / Python / Julia).\n\n\n\n\nYear\n\n\nAnother course or workshop\nInstitution · role\nShort description.\n\n\n\n\n\n\n\n\nReplace the two entries above with your real teaching. Duplicate the ::: {.entry} block for each one — same format as the Experience section on the About page.\n\n\n\n\nMaterials\nLink to slides, notebooks, or repositories here — for example a GitHub repo of course materials, or published notes."
+    "text": "In the classroom\nI teach statistics and data science at the University of Manchester, from first-year undergraduates to MSc students. I care about making statistical ideas usable — helping people move from “what does this output mean?” to reasoning confidently about their own data.\n\nCourse units\n\n\nMSc\n\n\nStatistical Foundations\nThe University of Manchester · DATA70121\nCore statistics for MSc Data Science students from a wide range of backgrounds.\n\n\n\n\nMSc\n\n\nComplex Survey Designs and Analysis\nThe University of Manchester · SOST70032\nDesign and analysis of complex surveys, for students in social statistics.\n\n\n\n\nUndergraduate\n\n\nIntroductory Statistics for Economists\nThe University of Manchester · SOST10062\nExploring data, probability and simple linear regression, for students in economics.\n\n\n\nWorkshops\n\n\nJune 2026\n\n\nBayesian Modeling and Inference: An Introduction to Stan for the Social Sciences\nThe University of Manchester\nA one-day workshop on Bayesian inference, MCMC, linear and logistic regression, and model comparison, with practicals in R and Stan.\nMaterials →\n\n\n\n\n2024\n\n\nSpatial Bayesian Statistics for Social Researchers\nBritish Society for Population Studies Annual Conference\nA hands-on tutorial on spatial regression with Bayesian estimation, using labour force data from India.\nOutline →\n\n\n\n\n2023\n\n\nSpatial Bayesian Statistics for Social Researchers\nBritish Society for Population Studies Annual Conference\nA tutorial on spatial regression for social researchers, with data and scripts for Stan and INLA.\nMaterials →"
   },
   {
     "objectID": "projects/hypoglycaemia-cgm.html",

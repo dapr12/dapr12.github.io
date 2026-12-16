@@ -221,7 +221,7 @@ a:focus-visible, .btn-pine:focus-visible {
 /* ---- Software: repo cards ---- */
 .repo-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 1rem;
   margin: 1rem 0 2.2rem;
 }
@@ -242,6 +242,7 @@ a:focus-visible, .btn-pine:focus-visible {
 }
 .repo p { color: var(--muted); font-size: 0.92rem; margin: 0.2rem 0 0.7rem; }
 .repo-link { font-family: var(--font-mono); font-size: 0.8rem; }
+.repo code { font-size: 0.78rem; white-space: nowrap; }
 
 @media (max-width: 720px) {
   .profile { grid-template-columns: 1fr; gap: 1.5rem; }
@@ -385,3 +386,8 @@ h1.page-title { margin-top: 1.5rem; }
 
 /* ---- Navbar: keep items on one line ---- */
 .navbar .nav-link { white-space: nowrap; padding-left: .42rem !important; padding-right: .42rem !important; }
+
+/* ---- Phones: show the full name in the top bar ---- */
+@media (max-width: 480px) {
+  .navbar .navbar-title { font-size: 0.95rem; letter-spacing: 0; }
+}
