@@ -13,5 +13,3 @@ Building pipelines to process large biomedical datasets, extract the features of
 
 - Feature extraction and classification on high-dimensional biomedical data.
 - Emphasis on reproducibility and interpretable outputs for clinical collaborators.
-
-*Replace this text with a fuller write-up, figures, or embedded analysis whenever you're ready — this page can run live R/Python/Julia code.*

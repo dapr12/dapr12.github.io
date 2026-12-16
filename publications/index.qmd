@@ -4,29 +4,60 @@ title: "Latest Publications"
 
 [Research output]{.eyebrow}
 
-A list of publications and preprints. The full and most current record lives on [Google Scholar](https://scholar.google.co.uk/citations?hl=en&user=BiUfLu8AAAAJ).
+## Recent Publications and Research Outputs {.section-title}
+
+My recent research focuses on Bayesian statistical methodology, survey data integration, information theory, uncertainty quantification and artificial intelligence. My work aims to advance rigorous and reproducible quantitative research through innovative statistical methods and open-source research software.
+
+The full record is on [Google Scholar](https://scholar.google.co.uk/citations?hl=en&user=BiUfLu8AAAAJ).
 
 <hr class="rule">
 
-::: {.callout-note appearance="simple"}
-**Add your publications here.** Two easy options:
+## Recent Papers and Preprints (2026) {.section-title}
 
-1. **List them by hand** below, one per entry — quickest to start.
-2. **Cite from a `.bib` file** — put entries in `references.bib` and reference them with `[@key]`, then add `bibliography: references.bib` to this page's front matter. Quarto formats the reference list automatically.
+:::: {.research-list}
+
+::: {.research-item}
+### Beyond Code Generation: Rethinking the Scientific Value of Research Software in the Age of Generative AI
+
+Submitted.
 :::
 
-## 2024
+::: {.research-item}
+### How Much Non-Probability Data Is Enough? An Entropy-Based Stopping Rule for Sample Integration
 
-:::: {.entry}
-::: {.when}
-2024
+Submitted.
 :::
-::: {.what}
-### Your paper title goes here
-[Journal or venue · co-authors]{.where}
 
-Short summary of the contribution. [PDF](#){.btn-pine .ghost} [DOI](#){.btn-pine .ghost}
+::: {.research-item}
+### Bayesian Uncertainty Quantification for AI-Augmented Social Science Data: A Framework for Combining Probability and Non-Probability Sources
+
+Submitted.
 :::
+
+::: {.research-item}
+### Measuring the Network Traffic Footprint of Motorway Collisions: A Counterfactual Sensor-Based Study Using Great Britain Collision Records
+
+Submitted.
+:::
+
 ::::
 
-*Duplicate the block above for each publication, or switch to the `.bib` workflow described in the note.*
+<hr class="rule">
+
+## Published Research Software (2026) {.section-title}
+
+:::: {.research-list}
+
+::: {.research-item}
+### [ordpp: Projection Pursuit with Monotone Scoring for Ordered Categorical Data](https://doi.org/10.32614/CRAN.package.ordpp)
+
+Published on CRAN.
+:::
+
+::: {.research-item}
+### [fdclassify: Supervised Classification for Functional Data via Signed Depth](https://doi.org/10.32614/CRAN.package.fdclassify)
+
+Published on CRAN.
+:::
+
+::::

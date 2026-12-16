@@ -35,9 +35,8 @@ assets/                Logo, profile photo (not currently used)
 
 ## Still to fill in
 
-1. Publications in `publications/index.qmd`.
-2. Podcast episodes, when the first one is ready (`podcast/index.qmd`).
-3. Optionally a CV. Leave out personal details: this repo is public.
+1. Podcast episodes, when the first one is ready (`podcast/index.qmd`).
+2. Optionally a CV. Leave out personal details: this repo is public.
 
 ## Run it locally
 
