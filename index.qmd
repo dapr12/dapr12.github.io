@@ -24,7 +24,7 @@ I develop statistical methods for learning from complex and imperfect data — [
 [Scholar](https://scholar.google.co.uk/citations?hl=en&user=BiUfLu8AAAAJ) ·
 [ORCID](https://orcid.org/0000-0002-9969-6065) ·
 [University profile](https://research.manchester.ac.uk/en/persons/diego.perezruiz/) ·
-[Email](contact.qmd)
+[Contact](contact.qmd)
 :::
 :::
 

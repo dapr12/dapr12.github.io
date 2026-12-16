@@ -1,21 +1,27 @@
 ---
 title: "AI Podcast"
-listing:
-  contents: episodes
-  sort: "date desc"
-  type: default
-  fields: [title, description, date]
-  feed: true
 ---
 
 [Conversations on AI & statistics]{.eyebrow}
 
-A podcast about machine learning, statistics, and the people building with them — accessible discussions that connect methods to real-world use. New episodes are listed below.
-
-::: {.social}
-[Apple Podcasts](#) ·
-[Spotify](#) ·
-[RSS](index.xml)
-:::
+A podcast about machine learning, statistics, and the people building with them — accessible discussions that connect methods to real-world use.
 
 <hr class="rule">
+
+[Stories]{.eyebrow}
+
+:::: {.repo-grid}
+::: {.repo}
+[Statistical Zen]{.repo-name}
+
+Forty short parables about statistics, covering core ideas, Bayesian methods, sampling, regression, causal inference and machine learning. You can filter them by topic and by level, from general readers to graduate students.
+
+[Read the stories →](https://rpubs.com/dapr12/statistical-zen-stories-of-numbers){.repo-link}
+:::
+::::
+
+<hr class="rule">
+
+[Episodes]{.eyebrow}
+
+**Coming soon.** The first episodes are on their way.

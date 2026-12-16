@@ -24,9 +24,9 @@ about.qmd              About — biography, education, experience
 projects/              Listing + one page per project
 software.qmd           Software — R packages and Shiny apps (repo cards)
 teaching.qmd           Teaching (courses, workshops, materials)
-podcast/               AI Podcast — listing + episodes/
+podcast/               AI Podcast — stories (episodes coming soon)
 publications/          Latest Publications (+ references.bib)
-contact.qmd            Contact links (+ optional Formspree form)
+contact.qmd            Contact links
 theme.scss             Light theme
 theme-dark.scss        Dark theme (used by the navbar toggle)
 styles.css             Custom components + dark-mode variables
@@ -35,10 +35,9 @@ assets/                Logo, profile photo (not currently used)
 
 ## Still to fill in
 
-1. Your real email in `contact.qmd` (replace `your.email@example.com`).
-2. Publications in `publications/index.qmd`.
-3. Podcast episodes in `podcast/episodes/`.
-4. Optionally a CV. Leave out date of birth and phone number: this repo is public.
+1. Publications in `publications/index.qmd`.
+2. Podcast episodes, when the first one is ready (`podcast/index.qmd`).
+3. Optionally a CV. Leave out personal details: this repo is public.
 
 ## Run it locally
 

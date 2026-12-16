@@ -65,17 +65,21 @@ body.quarto-dark {
   border-bottom: 1px solid var(--line);
   margin-bottom: 2.5rem;
 }
-.hero-title {
+/* Pandoc also puts this class on the wrapping <section>; style the heading only */
+h1.hero-title {
   font-family: var(--font-display);
   font-weight: 600;
   font-size: clamp(2.1rem, 5vw, 3.1rem);
   line-height: 1.05;
-  margin: 0.2rem 0 0.9rem;
+  margin: 0.2rem 0 1.5rem;
 }
 .hero-lede {
-  font-size: 1.12rem;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 400;
+  line-height: 1.65;
   color: var(--ink);
-  max-width: 34ch;
+  max-width: 44ch;
 }
 .hero-lede .thesis {
   color: var(--accent);
@@ -84,7 +88,7 @@ body.quarto-dark {
 .hero-figure svg { width: 100%; height: auto; display: block; }
 
 /* ---- Buttons ---- */
-.actions { margin: 1.4rem 0 1rem; display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.actions { margin: 1.9rem 0 1.2rem; display: flex; gap: 0.6rem; flex-wrap: wrap; }
 .btn-pine {
   font-family: var(--font-mono);
   font-size: 0.82rem;
