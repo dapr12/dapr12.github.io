@@ -1,0 +1,23 @@
+---
+title: "The B-AI DataLab"
+description: "A learning environment for statistics and data science that focuses on reasoning, not only on code."
+order: 3
+categories: [AI, Education]
+---
+
+## Overview
+
+The B-AI DataLab is a research prototype for teaching statistics and data science. It asks learners to diagnose, justify and stress-test analytical decisions, rather than only produce code that runs. Generative AI is optional: the core activities work without it.
+
+## What learners do
+
+- Check a model's assumptions and defend their choices.
+- Spot data leakage and test how well a model holds up.
+- Tell different kinds of uncertainty apart.
+- Judge statistical advice written by AI.
+
+## Explore
+
+- Code: [the-bai-datalab](https://github.com/dapr12/the-bai-datalab) on GitHub.
+
+This research is ongoing.

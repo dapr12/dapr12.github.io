@@ -1,0 +1,17 @@
+---
+title: "Adaptive survey design"
+description: "Choosing which groups to prioritise during fieldwork, based on what the survey aims to estimate."
+order: 2
+categories: [Surveys]
+---
+
+## Overview
+
+Surveys often direct extra contact attempts at the people who are least likely to respond. This can raise the response rate without making the results more accurate. This project studies how to choose which groups to prioritise by starting from the quantity the survey aims to estimate, known as the estimand.
+
+## Notes
+
+- Considers a group's size, how likely it is to respond, and how its missing answers might differ from those already collected.
+- Examines when information from outside the survey is reliable enough to guide these choices.
+
+This research is ongoing.

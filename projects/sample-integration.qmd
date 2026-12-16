@@ -1,0 +1,19 @@
+---
+title: "Bayesian integration of probability and non-probability samples"
+description: "Deciding how much non-probability data to combine with a probability sample. Funded by the British Academy/Leverhulme."
+order: 1
+categories: [Bayesian, Surveys]
+---
+
+## Overview
+
+Probability samples give a sound basis for learning about a population, but they are expensive and often small. Non-probability samples, such as opt-in online panels, are cheaper and larger, but they can be biased. This project develops Bayesian methods for combining the two, using entropy-based stopping rules to decide when adding more non-probability data is no longer worthwhile.
+
+## Funding
+
+British Academy/Leverhulme Small Research Grant, 2025: *Bayesian Integration of Probability and Non-Probability Samples via Entropy-Based Stopping Rules*.
+
+## Related work
+
+- Paper: *How Much Non-Probability Data Is Enough? An Entropy-Based Stopping Rule for Sample Integration* (submitted). See [Latest Publications](../publications/index.qmd).
+- R package: [bayesSampleMix](https://github.com/dapr12/bayesSampleMix), for combining a probability sample with a non-probability sample when some units don't fit the target model.

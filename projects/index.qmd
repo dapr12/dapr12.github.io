@@ -1,16 +1,40 @@
 ---
 title: "Projects"
 listing:
-  contents: "*.qmd"
-  exclude:
-    title: "Projects"
-  type: grid
-  sort: "date desc"
-  categories: true
-  fields: [title, description, categories]
-  grid-columns: 2
+  - id: current
+    contents:
+      - sample-integration.qmd
+      - adaptive-survey-design.qmd
+      - bai-datalab.qmd
+    type: grid
+    sort: "order"
+    fields: [title, description, categories]
+    grid-columns: 2
+    filter-ui: false
+    sort-ui: false
+  - id: earlier
+    contents:
+      - rare-disease-ml.qmd
+      - hypoglycaemia-cgm.qmd
+      - cycling-accidents.qmd
+    type: grid
+    sort: "date desc"
+    fields: [title, description, categories]
+    grid-columns: 2
+    filter-ui: false
+    sort-ui: false
 ---
 
 [Selected work]{.eyebrow}
 
-A few projects at the intersection of statistics, machine learning, and applied research.
+Projects in Bayesian statistics, survey methodology, artificial intelligence and applied research.
+
+## Current research
+
+::: {#current}
+:::
+
+## Earlier projects
+
+::: {#earlier}
+:::

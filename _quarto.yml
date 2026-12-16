@@ -8,7 +8,7 @@ project:
 
 website:
   title: "Diego Perez Ruiz"
-  description: "AI specialist and statistician working on AI, functional data and nonparametric statistics at the University of Manchester."
+  description: "Lecturer in Social Statistics at the University of Manchester, working on Bayesian statistics, survey methodology, data integration and artificial intelligence."
   site-url: https://dapr12.github.io
   favicon: assets/avatar.svg
   navbar:
