@@ -4,74 +4,62 @@ title: "Software"
 
 [Code & tools]{.eyebrow}
 
-Open-source packages, analysis code, and apps I build and maintain — mostly around statistics, functional data, and making methods easier to use. Most of it lives on [GitHub](https://github.com/dapr12).
+Open-source R packages and interactive apps I build and maintain, mostly for functional data, ordinal data, survey data and Bayesian statistics. More code is on [GitHub](https://github.com/dapr12).
 
-::: {.callout-note appearance="simple"}
-The cards below are placeholders. Replace the names, descriptions, and links with your real repositories — duplicate a `::: {.repo}` block for each one.
-:::
+## R packages
 
-## R
-
-Statistical methods and analysis code in R.
+Two packages are on CRAN, and a third has been submitted.
 
 :::: {.repo-grid}
 ::: {.repo}
-[pkgname]{.repo-name}
+[fdclassify]{.repo-name}
 
-An R package for functional-data methods — short description of what it does.
+Supervised classification for functional data using signed depth. It includes nearest-neighbour, kernel-density Bayes, logistic regression and GAM classifiers.
 
-[GitHub →](https://github.com/dapr12){.repo-link}
+`install.packages("fdclassify")`
+
+[CRAN →](https://CRAN.R-project.org/package=fdclassify){.repo-link}
 :::
 
 ::: {.repo}
-[analysis-scripts]{.repo-name}
+[ordpp]{.repo-name}
 
-Reproducible analysis code and helper functions used across projects.
+Exploratory projection pursuit for ordinal data. It estimates category scores and a projection direction together, with permutation tests on held-out data.
 
-[GitHub →](https://github.com/dapr12){.repo-link}
-:::
-::::
+`install.packages("ordpp")`
 
-## Julia
-
-High-performance implementations and experiments in Julia.
-
-:::: {.repo-grid}
-::: {.repo}
-[JuliaPkg.jl]{.repo-name}
-
-A Julia package for fast nonparametric estimation — short description.
-
-[GitHub →](https://github.com/dapr12){.repo-link}
+[CRAN →](https://CRAN.R-project.org/package=ordpp){.repo-link} · [GitHub →](https://github.com/dapr12/ordpp){.repo-link}
 :::
 
 ::: {.repo}
-[experiments]{.repo-name}
+[bayesSampleMix]{.repo-name}
 
-Benchmarks and numerical experiments comparing methods.
+Bayesian regression that combines a probability sample with a non-probability sample, allowing for units that don't fit the target model. With Constanza Avalos Valdebenito.
 
-[GitHub →](https://github.com/dapr12){.repo-link}
+Submitted to CRAN
+
+[GitHub →](https://github.com/dapr12/bayesSampleMix){.repo-link}
 :::
 ::::
 
 ## Apps
 
-Interactive tools, dashboards, and web apps that make methods usable without code.
+Interactive Shiny apps that run in the browser, with nothing to install.
 
 :::: {.repo-grid}
 ::: {.repo}
-[shiny-explorer]{.repo-name}
+[Bayesian Uncertainty]{.repo-name}
 
-A Shiny app for exploring a dataset or model interactively.
+Explore how much uncertainty comes from sampling and how much from unknown selection when probability samples are combined with AI-generated or other non-probability data.
 
-[Launch →](#){.repo-link} · [Source →](https://github.com/dapr12){.repo-link}
+[Launch →](https://dapr12.shinyapps.io/Bayesian_Uncertainty/){.repo-link} · [Paper code →](https://github.com/dapr12/bayesian-uncertainty-ai-data){.repo-link}
 :::
 
 ::: {.repo}
-[dashboard]{.repo-name}
+[Probability Calculator]{.repo-name}
 
-A small dashboard built with Quarto / Observable.
+Calculate and plot probabilities for the normal, binomial, Poisson, uniform, exponential and t distributions.
 
-[Launch →](#){.repo-link} · [Source →](https://github.com/dapr12){.repo-link}
+[Launch →](https://dapr12.shinyapps.io/probabilitycalculator/){.repo-link} · [GitHub →](https://github.com/dapr12/ProbCalculator){.repo-link}
 :::
 ::::

@@ -4,42 +4,90 @@ title: "Teaching"
 
 [In the classroom]{.eyebrow}
 
-Courses, workshops, and supervision in statistics, data analysis, and scientific computing. I care about making statistical ideas usable — helping people move from "what does this output mean?" to reasoning confidently about their own data.
+I teach statistics and data science at the University of Manchester, from first-year undergraduates to MSc students. I care about making statistical ideas usable — helping people move from "what does this output mean?" to reasoning confidently about their own data.
 
 <hr class="rule">
 
-[Courses & workshops]{.eyebrow}
+[Course units]{.eyebrow}
 
 :::: {.entry}
 ::: {.when}
-Year
+MSc
 :::
 ::: {.what}
-### Course or workshop title
-[Institution · role (lecturer / TA / instructor)]{.where}
+### Statistical Foundations
+[The University of Manchester · DATA70121]{.where}
 
-One or two lines on the topic, level, and tools used (R / Python / Julia).
+Core statistics for MSc Data Science students from a wide range of backgrounds.
 :::
 ::::
 
 :::: {.entry}
 ::: {.when}
-Year
+MSc
 :::
 ::: {.what}
-### Another course or workshop
-[Institution · role]{.where}
+### Complex Survey Designs and Analysis
+[The University of Manchester · SOST70032]{.where}
 
-Short description.
+Design and analysis of complex surveys, for students in social statistics.
 :::
 ::::
 
-::: {.callout-note appearance="simple"}
-Replace the two entries above with your real teaching. Duplicate the `::: {.entry}` block for each one — same format as the Experience section on the About page.
+:::: {.entry}
+::: {.when}
+Undergraduate
 :::
+::: {.what}
+### Introductory Statistics for Economists
+[The University of Manchester · SOST10062]{.where}
+
+Exploring data, probability and simple linear regression, for students in economics.
+:::
+::::
 
 <hr class="rule">
 
-[Materials]{.eyebrow}
+[Workshops]{.eyebrow}
 
-Link to slides, notebooks, or repositories here — for example a [GitHub repo](https://github.com/dapr12) of course materials, or published notes.
+:::: {.entry}
+::: {.when}
+June 2026
+:::
+::: {.what}
+### Bayesian Modeling and Inference: An Introduction to Stan for the Social Sciences
+[The University of Manchester]{.where}
+
+A one-day workshop on Bayesian inference, MCMC, linear and logistic regression, and model comparison, with practicals in R and Stan.
+
+[Materials →](https://github.com/dapr12/BayesSTAN-SocialSci){.repo-link}
+:::
+::::
+
+:::: {.entry}
+::: {.when}
+2024
+:::
+::: {.what}
+### Spatial Bayesian Statistics for Social Researchers
+[British Society for Population Studies Annual Conference]{.where}
+
+A hands-on tutorial on spatial regression with Bayesian estimation, using labour force data from India.
+
+[Outline →](https://github.com/dapr12/SpatialElementsBSPS2024){.repo-link}
+:::
+::::
+
+:::: {.entry}
+::: {.when}
+2023
+:::
+::: {.what}
+### Spatial Bayesian Statistics for Social Researchers
+[British Society for Population Studies Annual Conference]{.where}
+
+A tutorial on spatial regression for social researchers, with data and scripts for Stan and INLA.
+
+[Materials →](https://github.com/dapr12/SpatialRegressionBSPS2023){.repo-link}
+:::
+::::
