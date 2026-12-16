@@ -83,7 +83,7 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-current .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -92,11 +92,33 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-current'] = new List('listing-current', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-earlier .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-earlier'] = new List('listing-earlier', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -137,7 +159,7 @@ window.Quarto = {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -388,8 +410,7 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div><div class="category" data-category="SGVhbHRo">Health <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TWFjaGluZSUyMGxlYXJuaW5n">Machine learning <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U3RhdGlzdGljcw==">Statistics <span class="quarto-category-count">(2)</span></div><div class="category" data-category="VXJiYW4=">Urban <span class="quarto-category-count">(1)</span></div></div></div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -414,14 +435,78 @@ window.Quarto = {
 
 
 <p><span class="eyebrow">Selected work</span></p>
-<p>A few projects at the intersection of statistics, machine learning, and applied research.</p>
-
-
-
-
-<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
+<p>Projects in Bayesian statistics, survey methodology, artificial intelligence and applied research.</p>
+<section id="current-research" class="level2">
+<h2 class="anchored" data-anchor-id="current-research">Current research</h2>
+<div id="listing-current" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-2">
-<div class="g-col-1" data-index="0" data-categories="TWFjaGluZSUyMGxlYXJuaW5nJTJDSGVhbHRo" data-listing-date-sort="1577836800000" data-listing-file-modified-sort="1797422181274" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
+<div class="g-col-1" data-index="0" data-categories="QmF5ZXNpYW4lMkNTdXJ2ZXlz" data-listing-file-modified-sort="1797423593665" data-listing-reading-time-sort="1" data-listing-word-count-sort="115">
+<a href="../projects/sample-integration.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Bayesian integration of probability and non-probability samples
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QmF5ZXNpYW4='); return false;">Bayesian</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cw=='); return false;">Surveys</div>
+
+</div>
+<div class="card-text listing-description">
+<p>Deciding how much non-probability data to combine with a probability sample. Funded by the British Academy/Leverhulme.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="U3VydmV5cw==" data-listing-file-modified-sort="1797423593665" data-listing-reading-time-sort="1" data-listing-word-count-sort="90">
+<a href="../projects/adaptive-survey-design.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Adaptive survey design
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('U3VydmV5cw=='); return false;">Surveys</div>
+
+</div>
+<div class="card-text listing-description">
+<p>Choosing which groups to prioritise during fieldwork, based on what the survey aims to estimate.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="QUklMkNFZHVjYXRpb24=" data-listing-file-modified-sort="1797423593665" data-listing-reading-time-sort="1" data-listing-word-count-sort="82">
+<a href="../projects/bai-datalab.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+The B-AI DataLab
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QUk='); return false;">AI</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RWR1Y2F0aW9u'); return false;">Education</div>
+
+</div>
+<div class="card-text listing-description">
+<p>A learning environment for statistics and data science that focuses on reasoning, not only on code.</p>
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="earlier-projects" class="level2">
+<h2 class="anchored" data-anchor-id="earlier-projects">Earlier projects</h2>
+<div id="listing-earlier" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-2">
+<div class="g-col-1" data-index="0" data-categories="TWFjaGluZSUyMGxlYXJuaW5nJTJDSGVhbHRo" data-listing-date-sort="1577836800000" data-listing-file-modified-sort="1797423593665" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
 <a href="../projects/rare-disease-ml.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="card-body post-contents">
@@ -441,7 +526,7 @@ Machine learning for rare-disease pattern recognition
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="U3RhdGlzdGljcyUyQ0hlYWx0aA==" data-listing-date-sort="1569888000000" data-listing-file-modified-sort="1797422181274" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="58">
+<div class="g-col-1" data-index="1" data-categories="U3RhdGlzdGljcyUyQ0hlYWx0aA==" data-listing-date-sort="1569888000000" data-listing-file-modified-sort="1797423593665" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="58">
 <a href="../projects/hypoglycaemia-cgm.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="card-body post-contents">
@@ -461,7 +546,7 @@ Predicting hypoglycaemia from CGM in CHI
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="U3RhdGlzdGljcyUyQ1VyYmFu" data-listing-date-sort="1527811200000" data-listing-file-modified-sort="1797422181273" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
+<div class="g-col-1" data-index="2" data-categories="U3RhdGlzdGljcyUyQ1VyYmFu" data-listing-date-sort="1527811200000" data-listing-file-modified-sort="1797423593665" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
 <a href="../projects/cycling-accidents.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="card-body post-contents">
@@ -483,7 +568,13 @@ Probabilistic modelling of cycling-accident risk
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+
+
+
+</section>
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

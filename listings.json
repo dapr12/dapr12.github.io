@@ -2,6 +2,9 @@
   {
     "listing": "/projects/index.html",
     "items": [
+      "/projects/sample-integration.html",
+      "/projects/adaptive-survey-design.html",
+      "/projects/bai-datalab.html",
       "/projects/rare-disease-ml.html",
       "/projects/hypoglycaemia-cgm.html",
       "/projects/cycling-accidents.html"

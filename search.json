@@ -25,98 +25,77 @@
     "href": "projects/index.html",
     "title": "Projects",
     "section": "",
-    "text": "Selected work\nA few projects at the intersection of statistics, machine learning, and applied research.\n\n\n\n\n\n\n\n\n\n\n\nMachine learning for rare-disease pattern recognition\n\n\n\nMachine learning\n\nHealth\n\n\n\nPipelines to process biomedical data, extract features, and classify rare and undiagnosed diseases.\n\n\n\n\n\n\n\n\n\nPredicting hypoglycaemia from CGM in CHI\n\n\n\nStatistics\n\nHealth\n\n\n\nModelling the prediction of hypoglycaemia by continuous glucose monitoring in congenital hyperinsulinism.\n\n\n\n\n\n\n\n\n\nProbabilistic modelling of cycling-accident risk\n\n\n\nStatistics\n\nUrban\n\n\n\nA case study of cycling-accident risk across Greater Manchester.\n\n\n\n\n\nNo matching items"
+    "text": "Selected work\nProjects in Bayesian statistics, survey methodology, artificial intelligence and applied research."
   },
   {
-    "objectID": "projects/rare-disease-ml.html",
-    "href": "projects/rare-disease-ml.html",
-    "title": "Machine learning for rare-disease pattern recognition",
+    "objectID": "projects/index.html#current-research",
+    "href": "projects/index.html#current-research",
+    "title": "Projects",
+    "section": "Current research",
+    "text": "Current research\n\n\n\n\n\n\n\nBayesian integration of probability and non-probability samples\n\n\n\nBayesian\n\nSurveys\n\n\n\nDeciding how much non-probability data to combine with a probability sample. Funded by the British Academy/Leverhulme.\n\n\n\n\n\n\n\n\n\nAdaptive survey design\n\n\n\nSurveys\n\n\n\nChoosing which groups to prioritise during fieldwork, based on what the survey aims to estimate.\n\n\n\n\n\n\n\n\n\nThe B-AI DataLab\n\n\n\nAI\n\nEducation\n\n\n\nA learning environment for statistics and data science that focuses on reasoning, not only on code.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/index.html#earlier-projects",
+    "href": "projects/index.html#earlier-projects",
+    "title": "Projects",
+    "section": "Earlier projects",
+    "text": "Earlier projects\n\n\n\n\n\n\n\nMachine learning for rare-disease pattern recognition\n\n\n\nMachine learning\n\nHealth\n\n\n\nPipelines to process biomedical data, extract features, and classify rare and undiagnosed diseases.\n\n\n\n\n\n\n\n\n\nPredicting hypoglycaemia from CGM in CHI\n\n\n\nStatistics\n\nHealth\n\n\n\nModelling the prediction of hypoglycaemia by continuous glucose monitoring in congenital hyperinsulinism.\n\n\n\n\n\n\n\n\n\nProbabilistic modelling of cycling-accident risk\n\n\n\nStatistics\n\nUrban\n\n\n\nA case study of cycling-accident risk across Greater Manchester.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/hypoglycaemia-cgm.html",
+    "href": "projects/hypoglycaemia-cgm.html",
+    "title": "Predicting hypoglycaemia from CGM in CHI",
     "section": "",
-    "text": "Building pipelines to process large biomedical datasets, extract the features of interest, and perform classification for rare and undiagnosed diseases. The aim is to surface patterns that are hard to detect at the scale and noise level of real clinical data."
+    "text": "Modelling the prediction of hypoglycaemia from continuous glucose monitoring (CGM) in congenital hyperinsulinism (CHI). Parents of children with complex diseases need clear, understandable information about the condition to improve health outcomes — a goal that shaped both the modelling and how results were communicated."
   },
   {
-    "objectID": "projects/rare-disease-ml.html#overview",
-    "href": "projects/rare-disease-ml.html#overview",
-    "title": "Machine learning for rare-disease pattern recognition",
+    "objectID": "projects/hypoglycaemia-cgm.html#overview",
+    "href": "projects/hypoglycaemia-cgm.html#overview",
+    "title": "Predicting hypoglycaemia from CGM in CHI",
     "section": "",
-    "text": "Building pipelines to process large biomedical datasets, extract the features of interest, and perform classification for rare and undiagnosed diseases. The aim is to surface patterns that are hard to detect at the scale and noise level of real clinical data."
+    "text": "Modelling the prediction of hypoglycaemia from continuous glucose monitoring (CGM) in congenital hyperinsulinism (CHI). Parents of children with complex diseases need clear, understandable information about the condition to improve health outcomes — a goal that shaped both the modelling and how results were communicated."
   },
   {
-    "objectID": "projects/rare-disease-ml.html#notes",
-    "href": "projects/rare-disease-ml.html#notes",
-    "title": "Machine learning for rare-disease pattern recognition",
+    "objectID": "projects/hypoglycaemia-cgm.html#notes",
+    "href": "projects/hypoglycaemia-cgm.html#notes",
+    "title": "Predicting hypoglycaemia from CGM in CHI",
     "section": "Notes",
-    "text": "Notes\n\nFeature extraction and classification on high-dimensional biomedical data.\nEmphasis on reproducibility and interpretable outputs for clinical collaborators."
+    "text": "Notes\n\nTime-series and functional-data perspectives on CGM traces.\nPrediction framed around actionable, interpretable thresholds."
   },
   {
-    "objectID": "podcast/index.html",
-    "href": "podcast/index.html",
-    "title": "AI Podcast",
+    "objectID": "projects/sample-integration.html",
+    "href": "projects/sample-integration.html",
+    "title": "Bayesian integration of probability and non-probability samples",
     "section": "",
-    "text": "Conversations on AI & statistics\nA podcast about machine learning, statistics, and the people building with them — accessible discussions that connect methods to real-world use.\n\nStories\n\n\nStatistical Zen\nForty short parables about statistics, covering core ideas, Bayesian methods, sampling, regression, causal inference and machine learning. You can filter them by topic and by level, from general readers to graduate students.\nRead the stories →\n\n\n\nEpisodes\nComing soon. The first episodes are on their way."
+    "text": "Probability samples give a sound basis for learning about a population, but they are expensive and often small. Non-probability samples, such as opt-in online panels, are cheaper and larger, but they can be biased. This project develops Bayesian methods for combining the two, using entropy-based stopping rules to decide when adding more non-probability data is no longer worthwhile."
   },
   {
-    "objectID": "software.html",
-    "href": "software.html",
-    "title": "Software",
+    "objectID": "projects/sample-integration.html#overview",
+    "href": "projects/sample-integration.html#overview",
+    "title": "Bayesian integration of probability and non-probability samples",
     "section": "",
-    "text": "Code & tools\nOpen-source R packages and interactive apps I build and maintain, mostly for functional data, ordinal data, survey data and Bayesian statistics. More code is on GitHub."
+    "text": "Probability samples give a sound basis for learning about a population, but they are expensive and often small. Non-probability samples, such as opt-in online panels, are cheaper and larger, but they can be biased. This project develops Bayesian methods for combining the two, using entropy-based stopping rules to decide when adding more non-probability data is no longer worthwhile."
   },
   {
-    "objectID": "software.html#r-packages",
-    "href": "software.html#r-packages",
-    "title": "Software",
-    "section": "R packages",
-    "text": "R packages\nTwo packages are on CRAN, and a third has been submitted.\n\n\nfdclassify\nSupervised classification for functional data using signed depth. It includes nearest-neighbour, kernel-density Bayes, logistic regression and GAM classifiers.\ninstall.packages(\"fdclassify\")\nCRAN →\n\n\nordpp\nExploratory projection pursuit for ordinal data. It estimates category scores and a projection direction together, with permutation tests on held-out data.\ninstall.packages(\"ordpp\")\nCRAN → · GitHub →\n\n\nbayesSampleMix\nBayesian regression that combines a probability sample with a non-probability sample, allowing for units that don’t fit the target model. With Constanza Avalos Valdebenito.\nSubmitted to CRAN\nGitHub →"
+    "objectID": "projects/sample-integration.html#funding",
+    "href": "projects/sample-integration.html#funding",
+    "title": "Bayesian integration of probability and non-probability samples",
+    "section": "Funding",
+    "text": "Funding\nBritish Academy/Leverhulme Small Research Grant, 2025: Bayesian Integration of Probability and Non-Probability Samples via Entropy-Based Stopping Rules."
   },
   {
-    "objectID": "software.html#apps",
-    "href": "software.html#apps",
-    "title": "Software",
-    "section": "Apps",
-    "text": "Apps\nInteractive Shiny apps that run in the browser, with nothing to install.\n\n\nBayesian Uncertainty\nExplore how much uncertainty comes from sampling and how much from unknown selection when probability samples are combined with AI-generated or other non-probability data.\nLaunch → · Paper code →\n\n\nProbability Calculator\nCalculate and plot probabilities for the normal, binomial, Poisson, uniform, exponential and t distributions.\nLaunch → · GitHub →"
+    "objectID": "projects/sample-integration.html#related-work",
+    "href": "projects/sample-integration.html#related-work",
+    "title": "Bayesian integration of probability and non-probability samples",
+    "section": "Related work",
+    "text": "Related work\n\nPaper: How Much Non-Probability Data Is Enough? An Entropy-Based Stopping Rule for Sample Integration (submitted). See Latest Publications.\nR package: bayesSampleMix, for combining a probability sample with a non-probability sample when some units don’t fit the target model."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
     "section": "",
-    "text": "Biography\nI am broadly interested in statistical theory and methodology, with a particular focus on functional data and nonparametric statistics. Statistics matters more than ever because of the ease with which we now collect large amounts of data — and the real challenge is sorting through it to separate consistent patterns from noise. How best to use the tools that let us do that is the focus of my work.\nI completed my PhD in Mathematical Sciences at the University of Manchester. Before Manchester, I did an MSc in Statistics and Probability at the Center for Mathematical Research (CIMAT), and prior to that a BSc in Applied Mathematics and Computer Science at the National Autonomous University of Mexico (UNAM).\n\nEducation\n\n\n2019\n\n\nPhD, Mathematical Sciences\nThe University of Manchester\n\n\n\n\n2013\n\n\nMSc, Probability & Statistics\nCenter for Mathematical Research (CIMAT)\n\n\n\n\n2008\n\n\nBSc, Applied Mathematics & Computer Science\nNational Autonomous University of Mexico (UNAM)\n\n\n\nExperience\n\n\nDec 2019 — Present\n\n\nData Analyst\nMosscare St Vincent’s Housing Group\nDeveloping and maintaining asset-management databases that support the procurement, monitoring, and review of asset-investment programmes.\n\n\n\n\nSep — Nov 2019\n\n\nResearch Associate in Statistics\nUniversity of Manchester — Dept. of Mathematics\nModelling the prediction of hypoglycaemia from continuous glucose monitoring in congenital hyperinsulinism (CHI).\n\n\n\n\nApr — Aug 2018\n\n\nResearch Assistant in Statistics\nThe University of Manchester\nCarried a specific research agenda under the supervision of Prof. Wendy Olsen.\n\n\n\nBeyond work\nAway from the keyboard you’ll find me running 10Ks, swimming, and playing chess."
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Get in touch\nI’m based at the University of Manchester, Oxford Rd, Manchester M13 9PL.\nYou can find me on:\n\nGitHub · Google Scholar"
-  },
-  {
-    "objectID": "publications/index.html",
-    "href": "publications/index.html",
-    "title": "Latest Publications",
-    "section": "",
-    "text": "Research output"
-  },
-  {
-    "objectID": "publications/index.html#recent-publications-and-research-outputs",
-    "href": "publications/index.html#recent-publications-and-research-outputs",
-    "title": "Latest Publications",
-    "section": "Recent Publications and Research Outputs",
-    "text": "Recent Publications and Research Outputs\nMy recent research focuses on Bayesian statistical methodology, survey data integration, information theory, uncertainty quantification and artificial intelligence. My work aims to advance rigorous and reproducible quantitative research through innovative statistical methods and open-source research software.\nThe full record is on Google Scholar."
-  },
-  {
-    "objectID": "publications/index.html#recent-papers-and-preprints-2026",
-    "href": "publications/index.html#recent-papers-and-preprints-2026",
-    "title": "Latest Publications",
-    "section": "Recent Papers and Preprints (2026)",
-    "text": "Recent Papers and Preprints (2026)\n\n\nBeyond Code Generation: Rethinking the Scientific Value of Research Software in the Age of Generative AI\nSubmitted.\n\n\nHow Much Non-Probability Data Is Enough? An Entropy-Based Stopping Rule for Sample Integration\nSubmitted.\n\n\nBayesian Uncertainty Quantification for AI-Augmented Social Science Data: A Framework for Combining Probability and Non-Probability Sources\nSubmitted.\n\n\nMeasuring the Network Traffic Footprint of Motorway Collisions: A Counterfactual Sensor-Based Study Using Great Britain Collision Records\nSubmitted."
-  },
-  {
-    "objectID": "publications/index.html#published-research-software-2026",
-    "href": "publications/index.html#published-research-software-2026",
-    "title": "Latest Publications",
-    "section": "Published Research Software (2026)",
-    "text": "Published Research Software (2026)\n\n\nordpp: Projection Pursuit with Monotone Scoring for Ordered Categorical Data\nPublished on CRAN.\n\n\nfdclassify: Supervised Classification for Functional Data via Signed Depth\nPublished on CRAN."
+    "text": "In the classroom\nI teach statistics and data science at the University of Manchester, from first-year undergraduates to MSc students. I care about making statistical ideas usable — helping people move from “what does this output mean?” to reasoning confidently about their own data.\n\nCourse units\n\n\nMSc\n\n\nStatistical Foundations\nThe University of Manchester · DATA70121\nCore statistics for MSc Data Science students from a wide range of backgrounds.\n\n\n\n\nMSc\n\n\nComplex Survey Designs and Analysis\nThe University of Manchester · SOST70032\nDesign and analysis of complex surveys, for students in social statistics.\n\n\n\n\nUndergraduate\n\n\nIntroductory Statistics for Economists\nThe University of Manchester · SOST10062\nExploring data, probability and simple linear regression, for students in economics.\n\n\n\nWorkshops\n\n\nJune 2026\n\n\nBayesian Modeling and Inference: An Introduction to Stan for the Social Sciences\nThe University of Manchester\nA one-day workshop on Bayesian inference, MCMC, linear and logistic regression, and model comparison, with practicals in R and Stan.\nMaterials →\n\n\n\n\n2024\n\n\nSpatial Bayesian Statistics for Social Researchers\nBritish Society for Population Studies Annual Conference\nA hands-on tutorial on spatial regression with Bayesian estimation, using labour force data from India.\nOutline →\n\n\n\n\n2023\n\n\nSpatial Bayesian Statistics for Social Researchers\nBritish Society for Population Studies Annual Conference\nA tutorial on spatial regression for social researchers, with data and scripts for Stan and INLA.\nMaterials →"
   },
   {
     "objectID": "index.html",
@@ -147,32 +126,144 @@
     "text": "Books & Writing\nI am the author of a four-volume series on statistics, data science, machine learning and artificial intelligence with Julia for social scientists. My current writing projects extend this work into the mathematical foundations of large language models and of diffusion models for image generation.\n\n  Vol. IUsing Julia for Introductory Statistics in Social Sciences\n  Vol. IIIntermediate Statistical Modelling with Julia\n  Vol. IIIAdvanced Data Science and Machine Learning with Julia for Social Scientists\n  Vol. IVFoundation Models and Agentic AI with Julia for Social Scientists\n\nExplore all books →"
   },
   {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
+    "objectID": "publications/index.html",
+    "href": "publications/index.html",
+    "title": "Latest Publications",
     "section": "",
-    "text": "In the classroom\nI teach statistics and data science at the University of Manchester, from first-year undergraduates to MSc students. I care about making statistical ideas usable — helping people move from “what does this output mean?” to reasoning confidently about their own data.\n\nCourse units\n\n\nMSc\n\n\nStatistical Foundations\nThe University of Manchester · DATA70121\nCore statistics for MSc Data Science students from a wide range of backgrounds.\n\n\n\n\nMSc\n\n\nComplex Survey Designs and Analysis\nThe University of Manchester · SOST70032\nDesign and analysis of complex surveys, for students in social statistics.\n\n\n\n\nUndergraduate\n\n\nIntroductory Statistics for Economists\nThe University of Manchester · SOST10062\nExploring data, probability and simple linear regression, for students in economics.\n\n\n\nWorkshops\n\n\nJune 2026\n\n\nBayesian Modeling and Inference: An Introduction to Stan for the Social Sciences\nThe University of Manchester\nA one-day workshop on Bayesian inference, MCMC, linear and logistic regression, and model comparison, with practicals in R and Stan.\nMaterials →\n\n\n\n\n2024\n\n\nSpatial Bayesian Statistics for Social Researchers\nBritish Society for Population Studies Annual Conference\nA hands-on tutorial on spatial regression with Bayesian estimation, using labour force data from India.\nOutline →\n\n\n\n\n2023\n\n\nSpatial Bayesian Statistics for Social Researchers\nBritish Society for Population Studies Annual Conference\nA tutorial on spatial regression for social researchers, with data and scripts for Stan and INLA.\nMaterials →"
+    "text": "Research output"
   },
   {
-    "objectID": "projects/hypoglycaemia-cgm.html",
-    "href": "projects/hypoglycaemia-cgm.html",
-    "title": "Predicting hypoglycaemia from CGM in CHI",
-    "section": "",
-    "text": "Modelling the prediction of hypoglycaemia from continuous glucose monitoring (CGM) in congenital hyperinsulinism (CHI). Parents of children with complex diseases need clear, understandable information about the condition to improve health outcomes — a goal that shaped both the modelling and how results were communicated."
+    "objectID": "publications/index.html#recent-publications-and-research-outputs",
+    "href": "publications/index.html#recent-publications-and-research-outputs",
+    "title": "Latest Publications",
+    "section": "Recent Publications and Research Outputs",
+    "text": "Recent Publications and Research Outputs\nMy recent research focuses on Bayesian statistical methodology, survey data integration, information theory, uncertainty quantification and artificial intelligence. My work aims to advance rigorous and reproducible quantitative research through innovative statistical methods and open-source research software.\nThe full record is on Google Scholar."
   },
   {
-    "objectID": "projects/hypoglycaemia-cgm.html#overview",
-    "href": "projects/hypoglycaemia-cgm.html#overview",
-    "title": "Predicting hypoglycaemia from CGM in CHI",
-    "section": "",
-    "text": "Modelling the prediction of hypoglycaemia from continuous glucose monitoring (CGM) in congenital hyperinsulinism (CHI). Parents of children with complex diseases need clear, understandable information about the condition to improve health outcomes — a goal that shaped both the modelling and how results were communicated."
+    "objectID": "publications/index.html#recent-papers-and-preprints-2026",
+    "href": "publications/index.html#recent-papers-and-preprints-2026",
+    "title": "Latest Publications",
+    "section": "Recent Papers and Preprints (2026)",
+    "text": "Recent Papers and Preprints (2026)\n\n\nBeyond Code Generation: Rethinking the Scientific Value of Research Software in the Age of Generative AI\nSubmitted.\n\n\nHow Much Non-Probability Data Is Enough? An Entropy-Based Stopping Rule for Sample Integration\nSubmitted.\n\n\nBayesian Uncertainty Quantification for AI-Augmented Social Science Data: A Framework for Combining Probability and Non-Probability Sources\nSubmitted.\n\n\nMeasuring the Network Traffic Footprint of Motorway Collisions: A Counterfactual Sensor-Based Study Using Great Britain Collision Records\nSubmitted."
   },
   {
-    "objectID": "projects/hypoglycaemia-cgm.html#notes",
-    "href": "projects/hypoglycaemia-cgm.html#notes",
-    "title": "Predicting hypoglycaemia from CGM in CHI",
+    "objectID": "publications/index.html#published-research-software-2026",
+    "href": "publications/index.html#published-research-software-2026",
+    "title": "Latest Publications",
+    "section": "Published Research Software (2026)",
+    "text": "Published Research Software (2026)\n\n\nordpp: Projection Pursuit with Monotone Scoring for Ordered Categorical Data\nPublished on CRAN.\n\n\nfdclassify: Supervised Classification for Functional Data via Signed Depth\nPublished on CRAN."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Get in touch\nI’m based at the University of Manchester, Oxford Rd, Manchester M13 9PL.\nYou can find me on:\n\nGitHub · Google Scholar"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Biography\nI am a Lecturer in Social Statistics at the University of Manchester. I develop Bayesian methods for learning from complex and imperfect data, with a focus on survey methodology and on combining probability and non-probability samples.\nMuch of my work is about uncertainty: where it comes from, and how to measure and report it. I use ideas from information theory to guide how much data to collect or combine, and I study how artificial intelligence can be used in social science without losing statistical rigour. I also work on methods for functional and ordinal data, and share my methods as open-source R packages.\nI completed my PhD in Mathematical Sciences at the University of Manchester. Before Manchester, I did an MSc in Statistics and Probability at the Center for Mathematical Research (CIMAT), and prior to that a BSc in Applied Mathematics and Computer Science at the National Autonomous University of Mexico (UNAM).\n\nEducation\n\n\n2019\n\n\nPhD, Mathematical Sciences\nThe University of Manchester\n\n\n\n\n2013\n\n\nMSc, Probability & Statistics\nCenter for Mathematical Research (CIMAT)\n\n\n\n\n2008\n\n\nBSc, Applied Mathematics & Computer Science\nNational Autonomous University of Mexico (UNAM)\n\n\n\nExperience\n\n\nDec 2019 — Present\n\n\nData Analyst\nMosscare St Vincent’s Housing Group\nDeveloping and maintaining asset-management databases that support the procurement, monitoring, and review of asset-investment programmes.\n\n\n\n\nSep — Nov 2019\n\n\nResearch Associate in Statistics\nUniversity of Manchester — Dept. of Mathematics\nModelling the prediction of hypoglycaemia from continuous glucose monitoring in congenital hyperinsulinism (CHI).\n\n\n\n\nApr — Aug 2018\n\n\nResearch Assistant in Statistics\nThe University of Manchester\nCarried a specific research agenda under the supervision of Prof. Wendy Olsen.\n\n\n\nBeyond work\nAway from the keyboard you’ll find me running 10Ks, swimming, and playing chess."
+  },
+  {
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Software",
+    "section": "",
+    "text": "Code & tools\nOpen-source R packages and interactive apps I build and maintain, mostly for functional data, ordinal data, survey data and Bayesian statistics. More code is on GitHub."
+  },
+  {
+    "objectID": "software.html#r-packages",
+    "href": "software.html#r-packages",
+    "title": "Software",
+    "section": "R packages",
+    "text": "R packages\nTwo packages are on CRAN, and a third has been submitted.\n\n\nfdclassify\nSupervised classification for functional data using signed depth. It includes nearest-neighbour, kernel-density Bayes, logistic regression and GAM classifiers.\ninstall.packages(\"fdclassify\")\nCRAN →\n\n\nordpp\nExploratory projection pursuit for ordinal data. It estimates category scores and a projection direction together, with permutation tests on held-out data.\ninstall.packages(\"ordpp\")\nCRAN → · GitHub →\n\n\nbayesSampleMix\nBayesian regression that combines a probability sample with a non-probability sample, allowing for units that don’t fit the target model. With Constanza Avalos Valdebenito.\nSubmitted to CRAN\nGitHub →"
+  },
+  {
+    "objectID": "software.html#apps",
+    "href": "software.html#apps",
+    "title": "Software",
+    "section": "Apps",
+    "text": "Apps\nInteractive Shiny apps that run in the browser, with nothing to install.\n\n\nBayesian Uncertainty\nExplore how much uncertainty comes from sampling and how much from unknown selection when probability samples are combined with AI-generated or other non-probability data.\nLaunch → · Paper code →\n\n\nProbability Calculator\nCalculate and plot probabilities for the normal, binomial, Poisson, uniform, exponential and t distributions.\nLaunch → · GitHub →"
+  },
+  {
+    "objectID": "podcast/index.html",
+    "href": "podcast/index.html",
+    "title": "AI Podcast",
+    "section": "",
+    "text": "Conversations on AI & statistics\nA podcast about machine learning, statistics, and the people building with them — accessible discussions that connect methods to real-world use.\n\nStories\n\n\nStatistical Zen\nForty short parables about statistics, covering core ideas, Bayesian methods, sampling, regression, causal inference and machine learning. You can filter them by topic and by level, from general readers to graduate students.\nRead the stories →\n\n\n\nEpisodes\nComing soon. The first episodes are on their way."
+  },
+  {
+    "objectID": "projects/bai-datalab.html",
+    "href": "projects/bai-datalab.html",
+    "title": "The B-AI DataLab",
+    "section": "",
+    "text": "The B-AI DataLab is a research prototype for teaching statistics and data science. It asks learners to diagnose, justify and stress-test analytical decisions, rather than only produce code that runs. Generative AI is optional: the core activities work without it."
+  },
+  {
+    "objectID": "projects/bai-datalab.html#overview",
+    "href": "projects/bai-datalab.html#overview",
+    "title": "The B-AI DataLab",
+    "section": "",
+    "text": "The B-AI DataLab is a research prototype for teaching statistics and data science. It asks learners to diagnose, justify and stress-test analytical decisions, rather than only produce code that runs. Generative AI is optional: the core activities work without it."
+  },
+  {
+    "objectID": "projects/bai-datalab.html#what-learners-do",
+    "href": "projects/bai-datalab.html#what-learners-do",
+    "title": "The B-AI DataLab",
+    "section": "What learners do",
+    "text": "What learners do\n\nCheck a model’s assumptions and defend their choices.\nSpot data leakage and test how well a model holds up.\nTell different kinds of uncertainty apart.\nJudge statistical advice written by AI."
+  },
+  {
+    "objectID": "projects/bai-datalab.html#explore",
+    "href": "projects/bai-datalab.html#explore",
+    "title": "The B-AI DataLab",
+    "section": "Explore",
+    "text": "Explore\n\nCode: the-bai-datalab on GitHub.\n\nThis research is ongoing."
+  },
+  {
+    "objectID": "projects/rare-disease-ml.html",
+    "href": "projects/rare-disease-ml.html",
+    "title": "Machine learning for rare-disease pattern recognition",
+    "section": "",
+    "text": "Building pipelines to process large biomedical datasets, extract the features of interest, and perform classification for rare and undiagnosed diseases. The aim is to surface patterns that are hard to detect at the scale and noise level of real clinical data."
+  },
+  {
+    "objectID": "projects/rare-disease-ml.html#overview",
+    "href": "projects/rare-disease-ml.html#overview",
+    "title": "Machine learning for rare-disease pattern recognition",
+    "section": "",
+    "text": "Building pipelines to process large biomedical datasets, extract the features of interest, and perform classification for rare and undiagnosed diseases. The aim is to surface patterns that are hard to detect at the scale and noise level of real clinical data."
+  },
+  {
+    "objectID": "projects/rare-disease-ml.html#notes",
+    "href": "projects/rare-disease-ml.html#notes",
+    "title": "Machine learning for rare-disease pattern recognition",
     "section": "Notes",
-    "text": "Notes\n\nTime-series and functional-data perspectives on CGM traces.\nPrediction framed around actionable, interpretable thresholds."
+    "text": "Notes\n\nFeature extraction and classification on high-dimensional biomedical data.\nEmphasis on reproducibility and interpretable outputs for clinical collaborators."
+  },
+  {
+    "objectID": "projects/adaptive-survey-design.html",
+    "href": "projects/adaptive-survey-design.html",
+    "title": "Adaptive survey design",
+    "section": "",
+    "text": "Surveys often direct extra contact attempts at the people who are least likely to respond. This can raise the response rate without making the results more accurate. This project studies how to choose which groups to prioritise by starting from the quantity the survey aims to estimate, known as the estimand."
+  },
+  {
+    "objectID": "projects/adaptive-survey-design.html#overview",
+    "href": "projects/adaptive-survey-design.html#overview",
+    "title": "Adaptive survey design",
+    "section": "",
+    "text": "Surveys often direct extra contact attempts at the people who are least likely to respond. This can raise the response rate without making the results more accurate. This project studies how to choose which groups to prioritise by starting from the quantity the survey aims to estimate, known as the estimand."
+  },
+  {
+    "objectID": "projects/adaptive-survey-design.html#notes",
+    "href": "projects/adaptive-survey-design.html#notes",
+    "title": "Adaptive survey design",
+    "section": "Notes",
+    "text": "Notes\n\nConsiders a group’s size, how likely it is to respond, and how its missing answers might differ from those already collected.\nExamines when information from outside the survey is reliable enough to guide these choices.\n\nThis research is ongoing."
   },
   {
     "objectID": "projects/cycling-accidents.html",
