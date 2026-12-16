@@ -46,7 +46,7 @@
     "href": "projects/rare-disease-ml.html#notes",
     "title": "Machine learning for rare-disease pattern recognition",
     "section": "Notes",
-    "text": "Notes\n\nFeature extraction and classification on high-dimensional biomedical data.\nEmphasis on reproducibility and interpretable outputs for clinical collaborators.\n\nReplace this text with a fuller write-up, figures, or embedded analysis whenever you’re ready — this page can run live R/Python/Julia code."
+    "text": "Notes\n\nFeature extraction and classification on high-dimensional biomedical data.\nEmphasis on reproducibility and interpretable outputs for clinical collaborators."
   },
   {
     "objectID": "podcast/index.html",
@@ -95,14 +95,28 @@
     "href": "publications/index.html",
     "title": "Latest Publications",
     "section": "",
-    "text": "Research output\nA list of publications and preprints. The full and most current record lives on Google Scholar."
+    "text": "Research output"
   },
   {
-    "objectID": "publications/index.html#section",
-    "href": "publications/index.html#section",
+    "objectID": "publications/index.html#recent-publications-and-research-outputs",
+    "href": "publications/index.html#recent-publications-and-research-outputs",
     "title": "Latest Publications",
-    "section": "2024",
-    "text": "2024\n\n\n2024\n\n\nYour paper title goes here\nJournal or venue · co-authors\nShort summary of the contribution. PDF DOI\n\n\nDuplicate the block above for each publication, or switch to the .bib workflow described in the note."
+    "section": "Recent Publications and Research Outputs",
+    "text": "Recent Publications and Research Outputs\nMy recent research focuses on Bayesian statistical methodology, survey data integration, information theory, uncertainty quantification and artificial intelligence. My work aims to advance rigorous and reproducible quantitative research through innovative statistical methods and open-source research software.\nThe full record is on Google Scholar."
+  },
+  {
+    "objectID": "publications/index.html#recent-papers-and-preprints-2026",
+    "href": "publications/index.html#recent-papers-and-preprints-2026",
+    "title": "Latest Publications",
+    "section": "Recent Papers and Preprints (2026)",
+    "text": "Recent Papers and Preprints (2026)\n\n\nBeyond Code Generation: Rethinking the Scientific Value of Research Software in the Age of Generative AI\nSubmitted.\n\n\nHow Much Non-Probability Data Is Enough? An Entropy-Based Stopping Rule for Sample Integration\nSubmitted.\n\n\nBayesian Uncertainty Quantification for AI-Augmented Social Science Data: A Framework for Combining Probability and Non-Probability Sources\nSubmitted.\n\n\nMeasuring the Network Traffic Footprint of Motorway Collisions: A Counterfactual Sensor-Based Study Using Great Britain Collision Records\nSubmitted."
+  },
+  {
+    "objectID": "publications/index.html#published-research-software-2026",
+    "href": "publications/index.html#published-research-software-2026",
+    "title": "Latest Publications",
+    "section": "Published Research Software (2026)",
+    "text": "Published Research Software (2026)\n\n\nordpp: Projection Pursuit with Monotone Scoring for Ordered Categorical Data\nPublished on CRAN.\n\n\nfdclassify: Supervised Classification for Functional Data via Signed Depth\nPublished on CRAN."
   },
   {
     "objectID": "index.html",
